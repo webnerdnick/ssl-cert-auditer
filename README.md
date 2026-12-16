@@ -5,6 +5,7 @@ Finds and audits SSL/TLS certificates on the Linux host it runs on. You can brow
 It needs only Python 3.8+. It uses the `cryptography` package if it's installed (`python3-cryptography` on most distros). Otherwise it falls back to the `openssl` command, which gives less detail: no key matching and no PKCS#12 inspection.
 
 ```sh
+./cert_audit.py                      # user-limited interactive browser, full scan
 sudo ./cert_audit.py                 # interactive browser, full scan
 ./cert_audit.py --report             # text report (also used when stdout isn't a TTY)
 ./cert_audit.py --json > audit.json  # machine-readable
